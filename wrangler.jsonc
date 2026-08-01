@@ -10,7 +10,7 @@
     {
       "binding": "DB",
       "database_name": "carpinteiro-crm",
-      "database_id": "SUBSTITUIR_APOS_CRIAR_D1",
+      "database_id": "ba27b05e-92ce-4226-a3d2-e2b798af21f9",
       "migrations_dir": "migrations"
     }
   ]

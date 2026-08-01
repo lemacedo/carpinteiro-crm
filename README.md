@@ -42,11 +42,9 @@ npm test
 
 ## Cloudflare Worker + D1
 
-1. criar o D1 `carpinteiro-crm`;
-2. substituir `SUBSTITUIR_APOS_CRIAR_D1` em `wrangler.jsonc` pelo ID retornado;
-3. executar `npm run db:migrate:remote`;
-4. cadastrar `CRM_API_TOKEN`, `CRM_ENCRYPTION_SECRET` e `CRM_HMAC_SECRET` como secrets;
-5. executar `npm run deploy`;
-6. configurar o Worker da Page com a URL e o mesmo token.
+1. executar `npm run db:migrate:remote` no D1 `carpinteiro-crm` já configurado;
+2. cadastrar `CRM_API_TOKEN`, `CRM_ENCRYPTION_SECRET` e `CRM_HMAC_SECRET` como secrets;
+3. executar `npm run deploy`;
+4. configurar o Worker da Page com a URL e o mesmo token.
 
 Nunca commitar os três secrets.

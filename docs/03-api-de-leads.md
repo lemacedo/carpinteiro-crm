@@ -108,7 +108,9 @@ Arquivos centrais:
 - implementação e migration: concluídas;
 - testes automatizados: 7 aprovados;
 - Docker: health check e criação de lead sintético aprovados;
-- publicação Cloudflare: pendente de criar o D1 e o repositório GitHub deste módulo;
+- repositório GitHub: `lemacedo/carpinteiro-crm`, branch `codex/crm-lead-api`;
+- D1 de produção: `carpinteiro-crm` (`ba27b05e-92ce-4226-a3d2-e2b798af21f9`);
+- publicação Cloudflare: pendente de migration, secrets e deploy do Worker;
 - integração da Page: pendente da URL/token do CRM publicado;
 - campanha Meta: permanece pausada/bloqueada.
 
