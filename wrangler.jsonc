@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "carpinteiro-crm",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-08-01",
+  "vars": {
+    "CRM_ALLOWED_SPIKES": "ritmo"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "carpinteiro-crm",
+      "database_id": "SUBSTITUIR_APOS_CRIAR_D1",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

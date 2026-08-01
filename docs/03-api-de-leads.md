@@ -50,14 +50,23 @@ X-Idempotency-Key: <uuid>
 - `created_at` e `updated_at`;
 - estado: `new`, `contacted`, `qualified`, `discarded` ou `deleted`.
 
-## Implementação inicial proposta
+## Implementação entregue
 
 - API JavaScript em Cloudflare Worker;
 - Cloudflare D1 para persistência;
+- SQLite persistente no caminho oficial Docker/local;
 - secret para autenticação entre Workers;
-- secret separado para HMAC/criptografia;
+- secrets separados para HMAC e criptografia AES-GCM;
 - domínio opcional `crm.carpinteiro.app`, sem endpoint administrativo público;
 - migrations versionadas no repositório `carpinteiro-crm`.
+
+Arquivos centrais:
+
+- `src/lead-service.js`: contrato, validação, criptografia e deduplicação;
+- `src/worker.js`: entrada do Cloudflare Worker;
+- `src/d1-repository.js`: persistência de produção em D1;
+- `src/server.js` e `src/sqlite-repository.js`: execução Docker/local;
+- `migrations/0001_initial.sql`: schema de produção.
 
 ## Validações
 
@@ -93,6 +102,15 @@ X-Idempotency-Key: <uuid>
 9. confirmar persistência, consentimento e deduplicação;
 10. excluir o contato de teste;
 11. somente então liberar a campanha Meta.
+
+## Estado em 2026-08-01
+
+- implementação e migration: concluídas;
+- testes automatizados: 7 aprovados;
+- Docker: health check e criação de lead sintético aprovados;
+- publicação Cloudflare: pendente de criar o D1 e o repositório GitHub deste módulo;
+- integração da Page: pendente da URL/token do CRM publicado;
+- campanha Meta: permanece pausada/bloqueada.
 
 ## Critérios de aceite
 

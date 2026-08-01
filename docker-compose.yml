@@ -5,3 +5,13 @@ services:
       - "3001:3001"
     environment:
       PORT: 3001
+      DATA_PATH: /app/data/crm.sqlite
+      CRM_API_TOKEN: local-development-token
+      CRM_ENCRYPTION_SECRET: local-encryption-secret-change-me
+      CRM_HMAC_SECRET: local-hmac-secret-change-me
+      CRM_ALLOWED_SPIKES: ritmo
+    volumes:
+      - crm-data:/app/data
+
+volumes:
+  crm-data:

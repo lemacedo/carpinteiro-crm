@@ -1,4 +1,9 @@
 node_modules/
+.wrangler/
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
 .env
 .DS_Store
 coverage/
